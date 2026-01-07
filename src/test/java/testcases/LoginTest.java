@@ -34,6 +34,8 @@ public class LoginTest extends BaseClass {
         test = report.createTest("Invalid Login Test: " + dataMap.get("email"));
         logger.info("Running test for: " + dataMap.get("email"));
 
+        System.out.println("Print hello");
+        
         LoginPage lp = new LoginPage(driver);
         lp.login(dataMap.get("email"), dataMap.get("password"));
 
