@@ -35,6 +35,7 @@ public class LoginTest extends BaseClass {
         logger.info("Running test for: " + dataMap.get("email"));
 
         System.out.println("Print hello");
+        System.out.println("Print hello2");
         
         LoginPage lp = new LoginPage(driver);
         lp.login(dataMap.get("email"), dataMap.get("password"));
